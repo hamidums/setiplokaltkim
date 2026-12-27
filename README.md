@@ -1,0 +1,2 @@
+# setiplokaltkim
+Lokal

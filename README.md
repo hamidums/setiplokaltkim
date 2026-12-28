@@ -8,10 +8,10 @@
 - [AI_ENDPOINT](http://10.36.32.251:8080/api/v1)
 
 ## Daftar Server Lainnya
-- [Server Glumix (Port 80)](http://10.36.32.251:8501)
+- [Server Glumix (Port 8501)](http://10.36.32.251:8501)
 
-##- [Server Database Admin (Port 8080)](http://192.168.1.10:8080)
-##- [Server Monitoring Grafana (Port 3000)](http://192.168.1.10:3000)
+- [Server Compmix (Port 8502)](http://10.36.32.251:8502)
+- [Server Kompas Keramik (Port 8503)](http://10.36.32.251:8503)
 ##- [Server API Backend (Port 8000)](http://192.168.1.10:8000)
 ##- [Server File Sharing (Port 8081)](http://192.168.1.10:8081)
 ##- [Server Chat Internal (Port 5000)](http://192.168.1.10:5000)
